@@ -5,10 +5,10 @@ Go言語によるAPIと、Next.jsによるフロントエンドで構成され�
 <br>
 具体的には、以下の画像のように「商品一覧画面」で商品を見ることができ、「商品管理画面」で商品の登録・編集・削除が可能です。
 <p align="center">
-<img width="1000"  alt="商品一覧画面" src="https://github.com/user-attachments/assets/d76f5dba-fe80-4c53-b712-9c378a7ef68f" />
+<img width="1000" alt="商品一覧画面" src="https://github.com/user-attachments/assets/ef9245ce-482b-4393-9c79-c71517900f16" />
     <b>図1: 商品一覧画面</b>
    <br><br>
-<img width="1000"  alt="商品管理画面" src="https://github.com/user-attachments/assets/d9ad3ee6-ac3d-4f8f-85df-0dd5818d1765" />
+<img width="1000"  alt="商品管理画面" src="https://github.com/user-attachments/assets/692d7279-7739-4b47-8132-bae98ada7eae" />
    <b>図2: 商品管理画面</b>
     <br><br>
 </p>
@@ -23,6 +23,7 @@ Go言語によるAPIと、Next.jsによるフロントエンドで構成され�
     *   入力値バリデーション
 *   **認証・認可システム**
     *   ログイン機能 (`POST /login`)
+
     *   JWT (JSON Web Token) を用いた認証情報の管理
     *   ミドルウェアによる、管理者専用APIのアクセス制御 (ロールベース認可)
 *   **開発環境**
